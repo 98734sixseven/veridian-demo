@@ -1,0 +1,15 @@
+TALOS Natural Earth basemap
+
+The country geometry comes from Natural Earth vector v5.1.2, Admin 0
+Countries at 1:110m. Natural Earth releases the data into the public domain.
+
+Upstream:
+https://github.com/nvkelso/natural-earth-vector/blob/v5.1.2/geojson/ne_110m_admin_0_countries.geojson
+
+Upstream SHA-256:
+6866c877d39cba9c357620878839b336d569f8c662d3cfab4cb1dbe2d39c977f
+
+TALOS retained the published geometries and removed feature properties.
+The accompanying MapLibre style was authored for TALOS.
+
+Natural Earth terms: https://www.naturalearthdata.com/about/terms-of-use/

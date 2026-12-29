@@ -1,0 +1,71 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-12-28T20:00:00.000000Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-28T20:00:00.000000Z",
+      "mimetype": null,
+      "name": "Veridian_Enterprise_Analytics.ipynb",
+      "path": "Veridian_Enterprise_Analytics.ipynb",
+      "size": 3180,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-26T13:55:21.139568Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-26T13:55:06.950792Z",
+      "mimetype": null,
+      "name": "Veridian.ipynb",
+      "path": "Veridian.ipynb",
+      "size": 1436,
+      "type": "notebook",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-28T20:00:00.000000Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-28T20:00:00.000000Z",
+      "mimetype": "text/x-python",
+      "name": "veridian_client.py",
+      "path": "veridian_client.py",
+      "size": 5240,
+      "type": "file",
+      "writable": true
+    },
+    {
+      "content": null,
+      "created": "2026-12-26T13:55:21.134035Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-12-26T13:55:11.221811Z",
+      "mimetype": "text/csv",
+      "name": "Retail.csv",
+      "path": "Retail.csv",
+      "size": 4255,
+      "type": "file",
+      "writable": true
+    }
+  ],
+  "created": "2026-12-26T13:55:21.134035Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-12-28T20:00:00.000000Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}

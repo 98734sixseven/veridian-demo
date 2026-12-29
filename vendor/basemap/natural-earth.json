@@ -1,0 +1,16 @@
+{
+  "version": 8,
+  "name": "TALOS Natural Earth",
+  "sources": {
+    "countries": {
+      "type": "geojson",
+      "data": "/basemap/natural-earth.geojson",
+      "attribution": "<a href=\"https://www.naturalearthdata.com/about/terms-of-use/\">Natural Earth</a>"
+    }
+  },
+  "layers": [
+    { "id": "ocean", "type": "background", "paint": { "background-color": "#080f19" } },
+    { "id": "land", "type": "fill", "source": "countries", "paint": { "fill-color": "#182637" } },
+    { "id": "borders", "type": "line", "source": "countries", "paint": { "line-color": "#47576d", "line-width": 0.65 } }
+  ]
+}
